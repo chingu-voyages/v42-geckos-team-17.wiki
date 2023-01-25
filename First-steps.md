@@ -10,6 +10,10 @@
 ```
 npm install
 ```
+```
+cd client
+npm run dev
+```
 
 ## Before the first commit run:
 ```
